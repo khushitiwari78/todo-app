@@ -1,0 +1,234 @@
+/* ==========================
+   Reset
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* ==========================
+   Body
+========================== */
+
+body{
+    background:linear-gradient(135deg,#4CAF50,#2E8B57);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+/* ==========================
+   Container
+========================== */
+
+.container{
+    width:100%;
+    max-width:650px;
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+/* ==========================
+   Search
+========================== */
+
+#searchInput{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+/* ==========================
+   Input Section
+========================== */
+
+.input-box{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:15px;
+}
+
+.input-box input,
+.input-box select{
+    flex:1;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.button-box,
+.filter-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+button{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+#addBtn{
+    background:#4CAF50;
+}
+
+#clearBtn{
+    background:#f44336;
+}
+
+#allBtn{
+    background:#2196F3;
+}
+
+#completedBtn{
+    background:#009688;
+}
+
+#pendingBtn{
+    background:#ff9800;
+}
+
+/* ==========================
+   Task List
+========================== */
+
+ul{
+    list-style:none;
+}
+
+li{
+    background:#f5f5f5;
+    margin-bottom:12px;
+    padding:15px;
+    border-radius:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    transition:.3s;
+}
+
+li:hover{
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   Completed
+========================== */
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+
+/* ==========================
+   Button Group
+========================== */
+
+.btn-group{
+    display:flex;
+    gap:5px;
+    margin-top:10px;
+}
+
+.btn-group button{
+    padding:8px 12px;
+    font-size:13px;
+}
+
+/* ==========================
+   Counter
+========================== */
+
+.counter{
+    margin-top:20px;
+    background:#f4f4f4;
+    padding:15px;
+    border-radius:10px;
+}
+
+.counter p{
+    margin:6px 0;
+    font-weight:bold;
+}
+
+/* ==========================
+   Priority Colors
+========================== */
+
+.high{
+    color:red;
+    font-weight:bold;
+}
+
+.medium{
+    color:orange;
+    font-weight:bold;
+}
+
+.low{
+    color:green;
+    font-weight:bold;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:600px){
+
+.input-box{
+    flex-direction:column;
+}
+
+.button-box{
+    flex-direction:column;
+}
+
+.filter-box{
+    flex-direction:column;
+}
+
+.btn-group{
+    width:100%;
+    justify-content:center;
+}
+
+li{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+}

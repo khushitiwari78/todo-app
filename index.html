@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Version 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📝 My To-Do List</h1>
+
+        <!-- Search Box -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search Task..."
+        >
+
+        <!-- Input Section -->
+        <div class="input-box">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter Your Task"
+            >
+
+            <select id="priority">
+                <option value="High">🔴 High</option>
+                <option value="Medium">🟡 Medium</option>
+                <option value="Low">🟢 Low</option>
+            </select>
+
+            <input
+                type="date"
+                id="dueDate"
+            >
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-box">
+
+            <button id="addBtn">
+                Add Task
+            </button>
+
+            <button id="clearBtn">
+                Clear All
+            </button>
+
+        </div>
+
+        <!-- Filter -->
+        <div class="filter-box">
+
+            <button id="allBtn">
+                All
+            </button>
+
+            <button id="completedBtn">
+                Completed
+            </button>
+
+            <button id="pendingBtn">
+                Pending
+            </button>
+
+        </div>
+
+        <!-- Task List -->
+        <ul id="taskList"></ul>
+
+        <!-- Counter -->
+        <div class="counter">
+
+            <p id="taskCount">
+                Total Tasks : 0
+            </p>
+
+            <p id="completedCount">
+                Completed : 0
+            </p>
+
+            <p id="pendingCount">
+                Pending : 0
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
